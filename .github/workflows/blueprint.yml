@@ -54,7 +54,7 @@ jobs:
           use-github-cache: false
 
       - name: Compile blueprint and documentation
-        uses: leanprover-community/docgen-action@f78d5a9a1a728288aef64bde6f133d30a8511cb7 # 2025-06-27
+        uses: leanprover-community/docgen-action@main # use latest
         with:
           blueprint: true
           homepage: home_page
